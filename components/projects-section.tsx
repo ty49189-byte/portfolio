@@ -8,7 +8,7 @@ const PROJECTS = [
     description: 'Real-time WebRTC communication platform. Enables peer-to-peer video/audio calls with low latency. Built for seamless communication across the web.',
     technologies: ['WebRTC', 'React', 'Node.js', 'Socket.io', 'Express'],
     liveLink: 'https://synapse-live.example.com',
-    githubLink: 'https://github.com/yourgithubusername/synapse',
+    githubLink: 'https://github.com/ty49189-byte/synapse',
     highlights: ['P2P Video Calls', 'Real-time Signaling', 'Screen Sharing']
   },
   {
@@ -17,7 +17,7 @@ const PROJECTS = [
     description: 'Comprehensive productivity and habit tracking application. Track daily habits, manage tasks, and visualize progress with intuitive analytics.',
     technologies: ['React', 'MongoDB', 'Express', 'Node.js', 'TypeScript'],
     liveLink: 'https://prodify-app.example.com',
-    githubLink: 'https://github.com/yourgithubusername/prodify',
+    githubLink: 'https://prodify-roan.vercel',
     highlights: ['Habit Tracking', 'Task Management', 'Analytics Dashboard']
   },
   {
@@ -26,7 +26,7 @@ const PROJECTS = [
     description: 'Live coding collaboration platform enabling real-time code editing and execution. Multiple users can code together with instant synchronization.',
     technologies: ['Socket.io', 'React', 'Node.js', 'Monaco Editor', 'Docker'],
     liveLink: 'https://codesync-collab.example.com',
-    githubLink: 'https://github.com/yourgithubusername/codesync',
+    githubLink: 'https://github.com/ty49189-byte/code-sync',
     highlights: ['Live Collaboration', 'Code Execution', 'Real-time Sync']
   },
   {
@@ -37,6 +37,16 @@ const PROJECTS = [
     liveLink: 'https://unbekannt-app.example.com',
     githubLink: 'https://github.com/yourgithubusername/unbekannt',
     highlights: ['Anonymous Posts', 'Community Voting', 'Privacy First']
+  },
+  {
+    id: 5,
+    name: 'Cantilever',
+    description: 'a platform to help civil engineers to measure the forces',
+    technologies: ['Next.js', 'MongoDB', 'TypeScript', 'Tailwind CSS', 'Vercel'],
+    liveLink: 'https://cantilever-six.vercel.app',
+    liveLink: 'https://cantilever-six.vercel.app',
+    githubLink: 'https://github.com/eloncreates369/cantilever',
+    highlights: ['efficient and faster measuring of shear force and bending moment']
   },
 ];
 
